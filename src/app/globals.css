@@ -1,0 +1,7 @@
+/* app/globals.css */
+@import "tailwindcss";
+
+/* you can add normal css here if you want */
+html, body {
+  height: 100%;
+}
